@@ -22,8 +22,8 @@
     "mobile": "pnpm --filter @gcportrait/e2e run mobile"
   },
   "dependencies": {
-    "@fontsource/roboto": "^5.3.0",
-    "@fontsource/roboto-mono": "^5.3.0",
+    "@fontsource/roboto": "^5.3.1",
+    "@fontsource/roboto-mono": "^5.3.1",
     "@gcportrait/catalog": "workspace:*",
     "@gcportrait/demo-data": "workspace:*",
     "@gcportrait/graph": "workspace:*",
@@ -31,23 +31,23 @@
     "@gcportrait/ingest": "workspace:*",
     "@gcportrait/layout": "workspace:*",
     "@gcportrait/model": "workspace:*",
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "fuse.js": "^7.5.0",
     "idb": "^8.0.4",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.7",
-    "@types/react": "^19.3.0",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "axe-core": "^4.13.0",
-    "fake-indexeddb": "^6.2.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "axe-core": "^4.14.1",
+    "fake-indexeddb": "^6.2.9",
     "fast-check": "catalog:",
     "jsdom": "^30.1.2",
-    "vite": "^8.3.4"
+    "vite": "^8.4.4"
   }
 }

@@ -21,8 +21,8 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@fontsource/roboto": "^5.3.0",
-    "@fontsource/roboto-mono": "^5.3.0",
+    "@fontsource/roboto": "^5.3.1",
+    "@fontsource/roboto-mono": "^5.3.1",
     "@gcportrait/catalog": "workspace:*",
     "@gcportrait/demo-data": "workspace:*",
     "@gcportrait/frontend": "workspace:*",
