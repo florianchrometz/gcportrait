@@ -43,7 +43,7 @@
     "@types/node": "catalog:",
     "@types/opentype.js": "1.3.10",
     "fast-check": "catalog:",
-    "opentype.js": "1.3.4",
+    "opentype.js": "2.0.2",
     "prettier": "catalog:",
     "tsx": "catalog:"
   }
