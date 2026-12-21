@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "catalog:",
-    "@maxgraph/core": "0.25.0",
+    "@maxgraph/core": "0.25.3",
     "@playwright/test": "catalog:",
     "@resvg/resvg-js": "2.6.2",
     "@types/node": "catalog:",
